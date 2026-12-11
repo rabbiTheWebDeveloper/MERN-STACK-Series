@@ -21,7 +21,7 @@
     "react-router-dom": "^6.3.0",
 	"react-toastify": "^8.2.0",
     "react-tooltip": "^4.2.21",
-    "read-excel-file": "^5.2.28"
+    "read-excel-file": "^5.8.8"
   },
   "scripts": {
     "start": "react-scripts start",
